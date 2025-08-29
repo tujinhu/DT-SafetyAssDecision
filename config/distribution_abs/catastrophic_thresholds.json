@@ -1,0 +1,44 @@
+{
+    "gyro_rad[0]": {
+        "mean": 0.172009,
+        "std": 0.165136,
+        "lower_bound": -0.323398,
+        "upper_bound": 0.667415,
+        "level": "catastrophic"
+    },
+    "gyro_rad[1]": {
+        "mean": 0.259127,
+        "std": 0.37949,
+        "lower_bound": -0.30972,
+        "upper_bound": 0.727973,
+        "level": "catastrophic"
+    },
+    "gyro_rad[2]": {
+        "mean": 0.016843,
+        "std": 0.099172,
+        "lower_bound": -0.280672,
+        "upper_bound": 0.314358,
+        "level": "catastrophic"
+    },
+    "accelerometer_m_s2[0]": {
+        "mean": 3.109983,
+        "std": 4.121734,
+        "lower_bound": -9.255218,
+        "upper_bound": 15.475185,
+        "level": "catastrophic"
+    },
+    "accelerometer_m_s2[1]": {
+        "mean": 3.077029,
+        "std": 2.531499,
+        "lower_bound": -4.517467,
+        "upper_bound": 10.671525,
+        "level": "catastrophic"
+    },
+    "accelerometer_m_s2[2]": {
+        "mean": 3.614994,
+        "std": 5.701684,
+        "lower_bound": -13.490057,
+        "upper_bound": 20.720045,
+        "level": "catastrophic"
+    }
+}
